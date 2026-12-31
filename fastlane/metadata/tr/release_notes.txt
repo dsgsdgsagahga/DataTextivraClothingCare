@@ -1,0 +1,1 @@
+Genel istikrarı ve kullanılabilirliği artırmak için ufak tefek sorunlar giderildi; ayrıca daha erişilebilir, tutarlı ve kullanıcı dostu bir deneyim sağlamak amacıyla yeni yerelleştirme seçenekleri ve geliştirilmiş görsel öğeler eklendi.

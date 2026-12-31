@@ -1,0 +1,1 @@
+Minor issues have been fixed to improve overall stability and usability, while new localization options and enhanced visual elements have been introduced to provide a more accessible, consistent, and user-friendly experience.

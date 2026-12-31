@@ -1,0 +1,1 @@
+Naprawiono drobne błędy, aby poprawić ogólną stabilność i użyteczność, a także wprowadzono nowe opcje lokalizacji i ulepszone elementy wizualne, aby zapewnić bardziej dostępne, spójne i przyjazne dla użytkownika środowisko.

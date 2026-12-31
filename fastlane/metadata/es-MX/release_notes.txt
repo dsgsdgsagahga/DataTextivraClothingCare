@@ -1,0 +1,1 @@
+Se han corregido pequeños problemas para mejorar la estabilidad y la usabilidad generales, al tiempo que se han introducido nuevas opciones de localización y elementos visuales mejorados para proporcionar una experiencia más accesible, coherente y fácil de usar.

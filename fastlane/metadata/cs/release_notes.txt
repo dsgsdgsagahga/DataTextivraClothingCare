@@ -1,0 +1,1 @@
+Byly opraveny drobné problémy pro zlepšení celkové stability a použitelnosti a zároveň byly zavedeny nové možnosti lokalizace a vylepšené vizuální prvky pro zajištění přístupnějšího, konzistentnějšího a uživatelsky přívětivějšího prostředí.

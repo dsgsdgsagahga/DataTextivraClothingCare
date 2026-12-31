@@ -1,0 +1,1 @@
+Apróbb hibákat javítottunk az általános stabilitás és használhatóság javítása érdekében, miközben új lokalizációs lehetőségeket és továbbfejlesztett vizuális elemeket vezettünk be a könnyebben hozzáférhető, következetesebb és felhasználóbarátabb élmény érdekében.

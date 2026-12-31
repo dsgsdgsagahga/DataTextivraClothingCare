@@ -1,0 +1,1 @@
+Des problèmes mineurs ont été corrigés afin daméliorer la stabilité et la convivialité générales, tandis que de nouvelles options de localisation et des éléments visuels améliorés ont été introduits pour offrir une expérience plus accessible, cohérente et conviviale.

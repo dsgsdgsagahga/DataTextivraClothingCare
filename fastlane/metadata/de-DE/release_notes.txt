@@ -1,0 +1,1 @@
+Kleinere Probleme wurden behoben, um die allgemeine Stabilität und Benutzerfreundlichkeit zu verbessern. Gleichzeitig wurden neue Lokalisierungsoptionen und verbesserte visuelle Elemente eingeführt, um ein zugänglicheres, konsistenteres und benutzerfreundlicheres Erlebnis zu bieten.

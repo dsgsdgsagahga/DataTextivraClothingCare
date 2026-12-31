@@ -1,0 +1,1 @@
+Shan corregit problemes menors per millorar lestabilitat i la usabilitat generals, alhora que shan introduït noves opcions de localització i elements visuals millorats per oferir una experiència més accessible, coherent i fàcil dutilitzar.

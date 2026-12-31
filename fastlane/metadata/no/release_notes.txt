@@ -1,0 +1,1 @@
+Mindre problemer er rettet for å forbedre generell stabilitet og brukervennlighet, mens nye lokaliseringsalternativer og forbedrede visuelle elementer er introdusert for å gi en mer tilgjengelig, konsistent og brukervennlig opplevelse.

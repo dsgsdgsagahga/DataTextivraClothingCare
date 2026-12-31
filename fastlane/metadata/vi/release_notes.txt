@@ -1,0 +1,1 @@
+Các lỗi nhỏ đã được khắc phục để cải thiện tính ổn định và khả năng sử dụng tổng thể, đồng thời các tùy chọn bản địa hóa mới và các yếu tố hình ảnh được nâng cao đã được giới thiệu nhằm mang lại trải nghiệm dễ tiếp cận, nhất quán và thân thiện hơn với người dùng.

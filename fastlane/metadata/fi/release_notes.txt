@@ -1,0 +1,1 @@
+Pieniä ongelmia on korjattu yleisen vakauden ja käytettävyyden parantamiseksi, ja uusia lokalisointivaihtoehtoja ja parannettuja visuaalisia elementtejä on otettu käyttöön helppokäyttöisemmän, yhtenäisemmän ja käyttäjäystävällisemmän kokemuksen tarjoamiseksi.

@@ -1,0 +1,1 @@
+Au fost remediate probleme minore pentru a îmbunătăți stabilitatea și utilizabilitatea generală, în timp ce au fost introduse noi opțiuni de localizare și elemente vizuale îmbunătățite pentru a oferi o experiență mai accesibilă, consistentă și mai ușor de utilizat.
